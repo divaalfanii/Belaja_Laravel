@@ -50,6 +50,7 @@
           <li><hr class="dropdown-divider"></li>
           <li><a class="dropdown-item text-danger" href="#">Logout</a></li>
         </ul>
+        <p>{{$deskripsi}}</p>
       </div>
     </div>
   </div>
